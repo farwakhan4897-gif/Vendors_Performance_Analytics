@@ -1,4 +1,3 @@
-# Vendors_Performance_Analytics
 # Vendor Performance Analytics Platform
 
 > End-to-end data analytics and machine learning platform for a multi-store liquor distribution business.
